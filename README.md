@@ -1,3 +1,9 @@
+> **Unofficial Fork Notice**
+> This is an unofficial fork of [`the-shop/mitnc`](https://github.com/the-shop/mitnc).
+> The original `LICENSE` (`MITNC-1.0`) is kept unchanged.
+> The hardened custom draft is in [`MITNC-1.1-STRICT.txt`](./MITNC-1.1-STRICT.txt) (`LicenseRef-MITNC-1.1-STRICT`). It closes user-directed Claude usage, third-party gateway/ZDR, sponsorship, and laundering loopholes, removes the `non-binding` clause, and adds an express denial of authorization to Claude/Anthropic systems.
+> This is a **source-available** license (NOT OSI-approved open source) and is **not legal advice**.
+
 # MIT + NO CLAUDE License (`MITNC-1.0`)
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
