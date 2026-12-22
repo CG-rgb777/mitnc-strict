@@ -3,6 +3,7 @@
 > The original `LICENSE` (`MITNC-1.0`) is kept unchanged.
 > The hardened custom draft is in [`MITNC-1.1-STRICT.txt`](./MITNC-1.1-STRICT.txt) (`LicenseRef-MITNC-1.1-STRICT`). It closes user-directed Claude usage, third-party gateway/ZDR, sponsorship, and laundering loopholes, removes the `non-binding` clause, and adds an express denial of authorization to Claude/Anthropic systems.
 > This is a **source-available** license (NOT OSI-approved open source) and is **not legal advice**.
+
 > When copying `MITNC-1.1-STRICT.txt` into your own project, rename it to `LICENSE`, replace `The Shop` with your name, and set `LicenseRef-MITNC-1.1-STRICT` in your package metadata.
 
 # MIT + NO CLAUDE License (`MITNC-1.0`)
