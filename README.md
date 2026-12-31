@@ -1,10 +1,10 @@
 > **Unofficial Fork Notice**
 > This is an unofficial fork of [`the-shop/mitnc`](https://github.com/the-shop/mitnc).
 > The original `LICENSE` (`MITNC-1.0`) is kept unchanged.
-> The hardened custom draft is in [`MITNC-1.1-STRICT.txt`](./MITNC-1.1-STRICT.txt) (`LicenseRef-MITNC-1.1-STRICT`). It closes user-directed Claude usage, third-party gateway/ZDR, sponsorship, and laundering loopholes, removes the `non-binding` clause, and adds an express denial of authorization to Claude/Anthropic systems.
+> The hardened custom draft is in [`MITNC-1.2-STRICT.txt`](./MITNC-1.2-STRICT.txt) (`LicenseRef-MITNC-1.2-STRICT`). It builds on the `STRICT` draft (closing user-directed Claude usage, third-party gateway/ZDR, sponsorship, and laundering loopholes, and adding an express denial of authorization to Claude/Anthropic systems) and merges in the *No Capture* clauses from `MITNC-1.1` (CMI protection under 17 U.S.C. § 1202(c), Asymmetric Research Restriction / VIP Gating exclusion, and Safe Harbors / 30-day Exit Ramp strictly for non-Anthropic entities).
 > This is a **source-available** license (NOT OSI-approved open source) and is **not legal advice**.
 
-> When copying `MITNC-1.1-STRICT.txt` into your own project, rename it to `LICENSE`, replace `The Shop` with your name, and set `LicenseRef-MITNC-1.1-STRICT` in your package metadata.
+> When copying `MITNC-1.2-STRICT.txt` into your own project, rename it to `LICENSE`, replace `The Shop` with your name, and set `LicenseRef-MITNC-1.2-STRICT` in your package metadata.
 
 # MIT + NO CLAUDE License (`MITNC-1.0`)
 
