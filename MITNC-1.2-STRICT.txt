@@ -1,5 +1,5 @@
-MIT + NO CLAUDE / NO CAPTURE License - Hardened Custom Draft (MITNC-1.1-STRICT)
-SPDX-License-Identifier: LicenseRef-MITNC-1.1-STRICT
+MIT + NO CLAUDE / NO CAPTURE License - Hardened Custom Draft (MITNC-1.2-STRICT)
+SPDX-License-Identifier: LicenseRef-MITNC-1.2-STRICT
 Status: Source-available custom license (NOT OSI-approved Open Source)
 Notice: AUTHORIZATION DENIED to Claude, Claude Code, and all Anthropic systems.
 
